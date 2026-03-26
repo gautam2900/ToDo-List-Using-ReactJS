@@ -1,0 +1,76 @@
+body {
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Card */
+.todo-card {
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+  padding: 30px;
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.9);
+}
+
+/* Header */
+.todo-header {
+  font-weight: 700;
+  font-size: 1.8rem;
+  color: #333;
+  letter-spacing: 0.5px;
+}
+
+/* Input */
+.input-group input {
+  padding: 12px;
+  font-size: 1rem;
+  border-radius: 10px 0 0 10px !important;
+}
+
+.input-group .btn {
+  border-radius: 0 10px 10px 0 !important;
+  padding: 10px 20px;
+}
+
+/* List */
+.list-group-item {
+  border: none;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  padding: 15px 18px;
+  background: #f9fafb;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.list-group-item:hover {
+  background: #eef2ff;
+  transform: translateY(-2px);
+}
+
+/* Checkbox */
+.form-check-input {
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+/* Task text */
+.task-text {
+  flex: 1;
+  font-size: 1.05rem;
+  color: #333;
+}
+
+/* Buttons */
+.task-actions button {
+  margin-left: 10px;
+  border-radius: 8px;
+  padding: 4px 10px;
+  font-size: 0.85rem;
+}
+
+/* Delete button hover */
+.task-actions .btn-outline-danger:hover {
+  background-color: #dc3545;
+  color: #fff;
+}
